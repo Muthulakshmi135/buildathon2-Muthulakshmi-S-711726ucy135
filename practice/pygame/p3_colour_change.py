@@ -26,8 +26,13 @@ while running:
         if event.type == pygame.QUIT:
             running = False
         if event.type == pygame.KEYDOWN and event.key == pygame.K_SPACE:
-            color = (random.randint(255, 0, 0), random.randint(0, 255, 0), random.randint(0, 0, 255))
-
+            color = (random.randint(0, 255), random.randint(0, 255), random.randint(0, 255))
+        if event.type == pygame.KEYDOWN and event.key == pygame.K_r:
+            color = (255, 0, 0)
+        if event.type == pygame.KEYDOWN and event.key == pygame.K_g:
+            color = (0, 255, 0)
+        if event.type == pygame.KEYDOWN and event.key == pygame.K_b:
+            color = (0, 0, 255) 
     screen.fill(color)
     pygame.display.flip()
     clock.tick(60)
