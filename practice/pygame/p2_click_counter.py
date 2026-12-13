@@ -26,7 +26,8 @@ while running:
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
             running = False
-        # TODO 1: if this event is a mouse click, add 1 to clicks.
+        # TODO 1:
+
         #   Hint: look at how QUIT is checked above. The mouse-click event is pygame.MOUSEBUTTONDOWN
 
     # 3. DRAW
